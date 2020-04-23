@@ -5,4 +5,5 @@ Wiki du projet Wizardery(2020 - 2021) réalisé par Artan Sadiku, Nicolas Praz e
 *  [Maquette](Maquette)
 *  [Conception](Conception)
 *  [Descriptif détaillé](Descriptif_detaille)
+*  [Rendu](rendu/rendu.zip)
 
