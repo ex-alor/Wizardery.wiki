@@ -7,5 +7,6 @@ Wiki du projet Wizardery(2020 - 2021) réalisé par Artan Sadiku, Nicolas Praz e
 *  [Descriptif détaillé](Descriptif_detaille)
 # Rendu
 Ci-dessous se trouvent les fichiers pour le rendu de JEE et QdL (y compris la présentation)
+
 [rendu.zip](https://github.com/sadikuar/Wizardery/wiki/rendu/rendu.zip)
 
